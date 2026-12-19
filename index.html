@@ -94,12 +94,13 @@
     document.addEventListener("click",function(e){
       var a=e.target.closest&&e.target.closest("a,button");if(!a)return;
       var href=a.getAttribute("href")||"",t=(a.textContent||"").trim().toLowerCase();
-      if(href.indexOf("wiapy")>-1){var plano=href.indexOf("6b25cf27422cc8b61298ce2e")>-1?"basico":"completo";C("event","clique_checkout");C("event","checkout_"+plano);C("set","plano_clicado",plano);C("upgrade","checkout")}
+      if(href.indexOf("wiapy")>-1){var plano=href.indexOf("6b25cef4422cc8b61298b888")>-1?"basico":"completo";C("event","clique_checkout");C("event","checkout_"+plano);C("set","plano_clicado",plano);C("upgrade","checkout")}
       else if(/quero|acessar/.test(t)){C("event","clique_cta");var s=a.closest("section");if(s)C("event","cta_"+(s.getAttribute("data-sec")||"x"))}
       else if(a.closest("section")&&/perguntas/i.test((a.closest("section").textContent||"").slice(0,40))){C("event","abriu_faq")}
     },true);
   })();
   </script>
+  <script src="/assets/oferta.js" defer></script>
 </head>
 
   <body>
