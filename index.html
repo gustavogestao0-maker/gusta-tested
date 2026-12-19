@@ -69,6 +69,37 @@
   <meta name="twitter:description" content="Kit NailArt: 8 coleções com +1.300 artes para unhas, prontas para imprimir e aplicar. Entrega 100% digital por e-mail e WhatsApp.">
   <script type="module" crossorigin src="./assets/index-ChCQscl5.js"></script>
   <link rel="stylesheet" crossorigin href="./assets/index-C3GEl3LF.css">
+  <!-- Microsoft Clarity + rastreio de funil -->
+  <script>
+  (function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","zvpzt1p5lx");
+  (function(){
+    var C=function(){try{window.clarity.apply(null,arguments)}catch(e){}};
+    var ev={};function E(n){if(ev[n])return;ev[n]=1;C("event",n)}
+    // UTMs como tags: filtrar gravacoes por campanha/criativo
+    try{var q=new URLSearchParams(location.search);["utm_source","utm_campaign","utm_medium","utm_content","utm_term"].forEach(function(k){var v=q.get(k);if(v)C("set",k,v.slice(0,100))});C("set","origem",q.get("utm_source")?"anuncio":"direto")}catch(e){}
+    // profundidade de rolagem
+    var marcos=[25,50,75,90];
+    addEventListener("scroll",function(){var d=document.documentElement,p=(scrollY+innerHeight)/d.scrollHeight*100;marcos.forEach(function(m){if(p>=m)E("rolou_"+m)})},{passive:true});
+    // tempo na pagina
+    [15,30,60,120].forEach(function(s){setTimeout(function(){if(!document.hidden)E("tempo_"+s+"s")},s*1000)});
+    // secoes vistas (qual foi a ultima antes de sair)
+    function slug(t){return t.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]+/g,"_").replace(/^_|_$/g,"").slice(0,32)}
+    function observar(){
+      var ss=document.querySelectorAll("section");if(ss.length<5)return setTimeout(observar,500);
+      var io=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;var s=e.target,i=s.getAttribute("data-sec");E("secao_"+i);C("set","ultima_secao",i);io.unobserve(s)})},{rootMargin:"-45% 0px -45% 0px"});
+      ss.forEach(function(s,i){var h=s.querySelector("h1,h2,h3");var n=("0"+i).slice(-2)+"_"+(h?slug(h.textContent):"topo");s.setAttribute("data-sec",n);io.observe(s)});
+    }
+    if(document.readyState==="complete")observar();else addEventListener("load",observar);
+    // cliques nos botoes
+    document.addEventListener("click",function(e){
+      var a=e.target.closest&&e.target.closest("a,button");if(!a)return;
+      var href=a.getAttribute("href")||"",t=(a.textContent||"").trim().toLowerCase();
+      if(href.indexOf("wiapy")>-1){var plano=href.indexOf("6b25cf27422cc8b61298ce2e")>-1?"basico":"completo";C("event","clique_checkout");C("event","checkout_"+plano);C("set","plano_clicado",plano);C("upgrade","checkout")}
+      else if(/quero|acessar/.test(t)){C("event","clique_cta");var s=a.closest("section");if(s)C("event","cta_"+(s.getAttribute("data-sec")||"x"))}
+      else if(a.closest("section")&&/perguntas/i.test((a.closest("section").textContent||"").slice(0,40))){C("event","abriu_faq")}
+    },true);
+  })();
+  </script>
 </head>
 
   <body>
