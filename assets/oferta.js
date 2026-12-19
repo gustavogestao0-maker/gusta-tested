@@ -16,7 +16,7 @@
     ".nb-box{position:relative;width:100%;max-width:420px;max-height:94vh;overflow:auto;background:#fff;border-radius:22px;box-shadow:0 30px 80px rgba(0,0,0,.45);font-family:Inter,system-ui,sans-serif;color:#0c1c31;transform:translateY(18px) scale(.97);transition:transform .3s cubic-bezier(.2,.9,.3,1.2)}" +
     ".nb-ov.on .nb-box{transform:none}" +
     ".nb-top{background:#df3a3a;color:#fff;text-align:center;font:800 13px Montserrat,sans-serif;letter-spacing:.06em;padding:9px 12px;border-radius:22px 22px 0 0;text-transform:uppercase}" +
-    ".nb-img{display:block;width:100%;height:auto;aspect-ratio:2/1;object-fit:cover}" +
+    ".nb-img{display:block;width:100%;height:clamp(120px,18vh,210px);object-fit:contain;margin-top:8px}" +
     ".nb-in{padding:14px 16px 16px;text-align:center}" +
     ".nb-h{font:800 20px/1.18 Montserrat,sans-serif;margin:0 0 6px}" +
     ".nb-h b{color:#df3a3a}" +
@@ -46,7 +46,7 @@
       '<div class="nb-box" role="dialog" aria-modal="true">' +
         '<button class="nb-x" aria-label="Fechar">&times;</button>' +
         '<div class="nb-top">⚠️ Espera! Desconto liberado só agora</div>' +
-        '<img class="nb-img" src="/assets/img/oferta-popup.webp" alt="Kit NailArt Completo" width="640" height="400">' +
+        '<img class="nb-img" src="/assets/img/mockup-completo-bonus-v2.webp" alt="Kit NailArt Completo com os 4 bônus" width="941" height="941">' +
         '<div class="nb-in">' +
           '<h3 class="nb-h">Leve o <b>KIT COMPLETO</b> com os 4 bônus por só R$23,90</h3>' +
           '<p class="nb-p">São só <b>R$6 a mais</b> que o Básico pra levar o kit inteiro. Quase todo mundo que escolhe o Básico se arrepende de não ter pego os bônus.</p>' +
