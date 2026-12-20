@@ -1,6 +1,7 @@
 {
   "redirects": [
     { "source": "/up", "destination": "/upgrade-bonus-completo/", "permanent": false },
+    { "source": "/d0", "destination": "/d0-fe-e-pets/", "permanent": false },
     { "source": "/u1", "destination": "/u1-colecoes-ano-todo/", "permanent": false },
     { "source": "/d1", "destination": "/d1-colecoes-semestre/", "permanent": false },
     { "source": "/u2", "destination": "/u2-unhas-prontas/", "permanent": false },
