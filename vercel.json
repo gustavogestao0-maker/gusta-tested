@@ -1,0 +1,11 @@
+{
+  "redirects": [
+    { "source": "/up", "destination": "/upgrade-bonus-completo/", "permanent": false },
+    { "source": "/u1", "destination": "/u1-colecoes-ano-todo/", "permanent": false },
+    { "source": "/d1", "destination": "/d1-colecoes-semestre/", "permanent": false },
+    { "source": "/u2", "destination": "/u2-unhas-prontas/", "permanent": false },
+    { "source": "/d2", "destination": "/d2-unhas-prontas-mini/", "permanent": false },
+    { "source": "/u3", "destination": "/u3-decoracoes-tendencia/", "permanent": false },
+    { "source": "/d3", "destination": "/d3-top-12-decoracoes/", "permanent": false }
+  ]
+}
