@@ -8,7 +8,7 @@
 <link rel="icon" type="image/png" href="/assets/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800;900&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
-<!-- WIAPY_SCRIPT_HEAD -->
+<script src="https://wiapy.com/sell/1.0.0/sell.min.js"></script>
 <style>
 :root{--c:#7a2a5c;--e:#2e0f22}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -64,22 +64,26 @@ footer{text-align:center;font-size:11.5px;color:#8a8a8a;padding:18px}
   <p class="de">de <s>R$27,00</s> por apenas</p>
   <div class="price">R$9,90</div>
   <p class="unico">pagamento único · você economiza R$17,10</p>
-  <div class="wiapy-btn"><!-- WIAPY_HTML_BOTAO --><a class="cta" href="#" data-placeholder="1">Sim! Quero os 4 bônus</a></div>
+  <div class="wiapy-btn"><div id="wiapy_upsell"></div><script>initWiapyUpsell({"elementId": "wiapy_upsell", "linkUrl": "https://pay.wiapy.com/checkout/6b27484014bbf1ee84f165ff", "linkText": "Sim! Quero os 4 bônus", "styles": {"backgroundColor": "#1f9d55", "hoverBackgroundColor": "#178a49", "color": "#fff", "fontSize": "16.5px", "fontWeight": "800", "padding": "18px 14px", "borderRadius": "99px", "fontFamily": "Montserrat, system-ui, sans-serif", "width": "100%", "textTransform": "uppercase", "boxShadow": "0 10px 24px rgba(31,157,85,.4)", "hoverTransform": "scale(1.02)"}, "refusalLinkUrl": "/u1-colecoes-ano-todo/", "refusalLinkText": "Não, quero ficar só com o Básico", "refusalLinkColor": "#8a8a8a"});</script></div>
   <p class="safe">🔒 Compra com 1 clique, sem digitar o cartão de novo</p>
-  <a class="no" href="/u1-colecoes-ano-todo/">Não, quero ficar só com o Básico</a>
+  <a class="no" style="display:none" href="/u1-colecoes-ano-todo/">Não, quero ficar só com o Básico</a>
 </div></div>
 
 <section class="sec"><h3>A diferença pro Completo por menos</h3><p>Quem comprou o Completo pagou R$10 a mais pra ter esses bônus. Aqui você leva os 4 por R$9,90, só nesta página.</p></section>
 <section class="sec"><div class="gar"><img src="/assets/selo-garantia-15-dias.webp" alt="Garantia de 15 dias" width="80" height="80"><p><b>Garantia de 15 dias:</b> se não gostar, pede o reembolso e recebe 100% do valor de volta.</p></div></section>
 <section class="fim"><div class="w">
   <h3>Essa condição só aparece agora, nesta página.</h3>
-  <div class="wiapy-btn"><!-- WIAPY_HTML_BOTAO --><a class="cta" href="#" data-placeholder="1">Sim! Quero os 4 bônus</a></div>
-  <a class="no" href="/u1-colecoes-ano-todo/">Não, quero ficar só com o Básico</a>
+  <div class="wiapy-btn"><div id="wiapy_upsell2"></div><script>initWiapyUpsell({"elementId": "wiapy_upsell2", "linkUrl": "https://pay.wiapy.com/checkout/6b27484014bbf1ee84f165ff", "linkText": "Sim! Quero os 4 bônus", "styles": {"backgroundColor": "#1f9d55", "hoverBackgroundColor": "#178a49", "color": "#fff", "fontSize": "16.5px", "fontWeight": "800", "padding": "18px 14px", "borderRadius": "99px", "fontFamily": "Montserrat, system-ui, sans-serif", "width": "100%", "textTransform": "uppercase", "boxShadow": "0 10px 24px rgba(31,157,85,.4)", "hoverTransform": "scale(1.02)"}, "refusalLinkUrl": "/u1-colecoes-ano-todo/", "refusalLinkText": "Não, quero ficar só com o Básico", "refusalLinkColor": "#c9d6cd"});</script></div>
+  <a class="no" style="display:none" href="/u1-colecoes-ano-todo/">Não, quero ficar só com o Básico</a>
 </div></section>
 <footer>✦ Material exclusivo de Samira Oliveira · Proibida reprodução e plágio ✦</footer>
 <script>
 // leva os parâmetros da compra (ids da Wiapy, utms) pra próxima etapa
 document.querySelectorAll('a.no').forEach(function(a){if(location.search)a.href+=location.search;});
+</script>
+<script>
+document.querySelectorAll('a.no').forEach(function(a){a.href=a.getAttribute('href')+location.search;});
+setTimeout(function(){var w=document.getElementById('wiapy_upsell');if(!w||getComputedStyle(w).display==='none'||!w.innerHTML){document.querySelectorAll('a.no').forEach(function(a){a.style.display='block';});}},5000);
 </script>
 </body>
 </html>
