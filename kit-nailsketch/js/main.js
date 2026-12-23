@@ -1,8 +1,8 @@
-/* NailSketch — lógica da página. Os dados ficam em /kit-nailsketch/js/config.js. */
+/* NailArt — lógica da página. Os dados ficam em /kit-nailsketch/js/config.js. */
 (function () {
   "use strict";
 
-  var C = window.NAILSKETCH || {};
+  var C = window.NAILART || {};
   var $ = function (s, r) { return (r || document).querySelector(s); };
   var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
 
@@ -250,7 +250,7 @@
         '<rect x="280" y="95" width="230" height="270" rx="14" fill="none" stroke="#d4af5c" stroke-width="4"/>' +
         nails + espiral +
         PLAY(640, 230, 88).replace(/PLAYID/g, "b");
-      return capaBase("b", "#2c4a8a", "#1b2440", "#bcd3f0", miolo, "VIDEOAULA", "Monte seu caderno", "de artes NailSketch");
+      return capaBase("b", "#2c4a8a", "#1b2440", "#bcd3f0", miolo, "VIDEOAULA", "Monte seu caderno", "de artes NailArt");
     }
   };
   var bonusTodos = C.bonus || [];

@@ -1,12 +1,12 @@
 /* =====================================================================
-   NailSketch — CONFIGURAÇÃO DA PÁGINA (edite só este arquivo)
+   NailArt — CONFIGURAÇÃO DA PÁGINA (edite só este arquivo)
    ---------------------------------------------------------------------
    Regra geral: deixe `null` tudo o que ainda NÃO foi confirmado.
    - Na prévia de desenvolvimento (localhost, arquivo local ou ?previa=1)
      os itens pendentes aparecem sinalizados em amarelo.
    - Na página pública, itens `null` ou `confirmado: false` ficam ocultos.
    ===================================================================== */
-window.NAILSKETCH = {
+window.NAILART = {
 
   /* ---------- BARRA DO TOPO --------------------------------------------
      `sempre: true` mostra a barra o tempo todo com o texto abaixo.
@@ -103,7 +103,7 @@ window.NAILSKETCH = {
   ],
 
   /* ---------- DEPOIMENTOS -----------------------------------------------
-     Somente avaliações reais de clientes do NailSketch.
+     Somente avaliações reais de clientes do NailArt.
      Ex.: { nome: "Ana", cidade: "Recife/PE", texto: "..." }
      ou   { imagem: "img/depoimentos/print-01.webp", alt: "Mensagem da cliente Ana" } */
   depoimentos: []
