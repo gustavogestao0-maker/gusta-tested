@@ -54,6 +54,7 @@
             '<li>✅ +1.300 artes prontas (8 coleções)</li>' +
             '<li>🎁 2 videoaulas: aplicação + caderno de artes</li>' +
             '<li>🎁 Coleções Docinhos e Frutas (+288 artes)</li>' +
+            '<li>📲 Digital, em PDF: chega no WhatsApp e e-mail</li>' +
             '<li>🛡️ Garantia de 15 dias</li>' +
           '</ul>' +
           '<p class="nb-pr">de <s>R$57,00</s> &nbsp;·&nbsp; <s>R$27,90</s> por apenas</p>' +
