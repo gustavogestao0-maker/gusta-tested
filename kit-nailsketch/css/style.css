@@ -417,3 +417,6 @@ main section[id], #como-funciona { scroll-margin-top: calc(var(--topbar-h) + 12p
   .fan__badge { width: 112px; height: 112px; }
   .fan__badge strong { font-size: 28px; }
 }
+
+/* Barra fixa do topo desligada a pedido (23/12/2026) */
+.topbar { display: none !important; }
