@@ -46,14 +46,14 @@
       '<div class="nb-box" role="dialog" aria-modal="true">' +
         '<button class="nb-x" aria-label="Fechar">&times;</button>' +
         '<div class="nb-top">⚠️ Espera! Desconto liberado só agora</div>' +
-        '<img class="nb-img" src="/assets/img/mockup-completo-bonus-v2.webp" alt="Kit NailArt Completo com os 4 bônus" width="941" height="941">' +
+        '<img class="nb-img" src="/assets/img/kit-completo-v3.webp" alt="Kit NailArt Completo com os 4 bônus" width="900" height="980">' +
         '<div class="nb-in">' +
           '<h3 class="nb-h">Leve o <b>KIT COMPLETO</b> com os 4 bônus por só R$23,90</h3>' +
           '<p class="nb-p">São só <b>R$6 a mais</b> que o Básico pra levar o kit inteiro. Quase todo mundo que escolhe o Básico se arrepende de não ter pego os bônus.</p>' +
           '<ul class="nb-ul">' +
-            '<li>✅ +1.300 artes prontas (8 coleções)</li>' +
-            '<li>🎁 2 videoaulas: aplicação + caderno de artes</li>' +
-            '<li>🎁 Coleções Docinhos e Frutas (+288 artes)</li>' +
+            '<li>✅ 1.344 artes em PDF (o Básico tem 768)</li>' +
+            '<li>🎁 Coleções bônus Docinhos e Frutas</li>' +
+            '<li>🎁 Coleções bônus Lanches e Animais</li>' +
             '<li>📲 Digital, em PDF: chega no WhatsApp e e-mail</li>' +
             '<li>🛡️ Garantia de 15 dias</li>' +
           '</ul>' +
